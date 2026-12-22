@@ -980,7 +980,7 @@ section+section{margin-top:clamp(38px,5vw,68px);border-top:1px solid var(--line)
   <section id="s7">
 <style>
 #s7 .board{grid-template-columns:minmax(0, .92fr) minmax(0,1.08fr)}
-#s7 .board.covers{grid-template-columns:repeat(2,minmax(0,1fr))}
+#s7 #slide01 .mock-title span{display:block}
 #s7 .mock-title{font-size:clamp(26px,3.55cqw,45px);line-height:1.14;hyphens:auto}
 #s7 .long-title .mock-title{font-size:clamp(25px,3.1cqw,38px)}
 #s7 .copy-list{padding:0;list-style:none;font-weight:500;font-size:16px;line-height:1.52}
@@ -988,13 +988,8 @@ section+section{margin-top:clamp(38px,5vw,68px);border-top:1px solid var(--line)
 #s7 .copy-list li{padding:12px 0;overflow-wrap:anywhere}
 #s7 .copy-list li+li{border-top:1px solid var(--line)}
 #s7 .copy-list li:first-child{padding-top:0}#s7 .copy-list li:last-child{padding-bottom:0}
-#s7 .mock-sub{font-size:clamp(17px,2cqw,21px);line-height:1.38;margin-top:18px}
-#s7 .covers .mock-title span{display:block}
-#s7 .covers .paper{background:linear-gradient(150deg,#f0e9df,#f8f4ec)}
-#s7 .covers .copy-list{margin-top:20px}#s7 .covers li{padding:9px 0}
-#s7 .covers li:nth-last-child(2){font-size:clamp(25px,3.2cqw,36px);color:var(--red);padding-bottom:0}
-#s7 .covers li:last-child{border:0;padding-top:0}
-#s7 .covers small,#s7 .portion small{color:var(--red)}
+#s7 .mock-sub{color:var(--ink);font-size:clamp(17px,2cqw,21px);line-height:1.38;margin-top:18px}
+#s7 .portion small{color:var(--red)}
 #s7 .portion{grid-column:1/-1;background:transparent;border:1px solid var(--line);break-inside:avoid}
 #s7 .portion h5{font-size:clamp(17px,2.2cqw,23px);margin:0 0 16px}
 #s7 .portion th{text-transform:none;display:table-cell;font:inherit;font-weight:700;color:var(--muted);text-align:left}
@@ -1007,8 +1002,8 @@ section+section{margin-top:clamp(38px,5vw,68px);border-top:1px solid var(--line)
 #s7 .mathline+.mathline{border-top:1px solid var(--line)}#s7 .mathline:last-child{padding-bottom:0}
 #s7 .mathline span{color:var(--muted);font-size:14px}
 #s7 .visual{grid-template-columns:minmax(152px,23%) minmax(0,1fr)}
-#s7 .visual small{overflow-wrap:normal;hyphens:none}#s7 .vis-note{line-height:1.55}
-@media screen and (max-width:940px){#s7 .board,#s7 .board.covers,#s7 .visual{grid-template-columns:minmax(0,1fr)}#s7 .portion td{padding:6px 0}#s7 .portion td::before{content:attr(data-label);display:block;font-weight:650;font-size:12px;color:var(--muted)}#s7 .portion .base td{background:transparent}#s7 .portion td:first-child{font-weight:760}#s7 .portion td:first-child::before{display:none}}
+#s7 .visual small{text-transform:none;color:var(--muted);font-size:14px;overflow-wrap:normal;hyphens:none}#s7 .vis-note{line-height:1.55}
+@media screen and (max-width:940px){#s7 .board,#s7 .visual{grid-template-columns:minmax(0,1fr)}#s7 .portion td{padding:6px 0}#s7 .portion td::before{content:attr(data-label);display:block;font-weight:650;font-size:12px;color:var(--muted)}#s7 .portion .base td{background:transparent}#s7 .portion td:first-child{font-weight:760}#s7 .portion td:first-child::before{display:none}}
 @media print{#s7 .mock-title{font-size:18pt}#s7 .copy-list,#s7 .vis-note{font-size:10pt}#s7 .copy-list li{padding:5px 0}#slide09{break-inside:auto}#s7 .portion{padding:12px}#s7 .portion th,#s7 .portion td{padding:6px}#s7 .formula{font-size:16pt}}
 </style>
 <div class="inside">
@@ -1016,7 +1011,7 @@ section+section{margin-top:clamp(38px,5vw,68px);border-top:1px solid var(--line)
 <h3>16 слайдов · HoReCa · 6 кг и 4 × 6 кг</h3>
 <div class="digest"><p class="digest-text">Концентрат морса «Брусника». От знакомства со вкусом и технологией производства до расчёта себестоимости порции, первой пробы и регулярных поставок.</p><button class="expand-btn" type="button">Развернуть раздел +</button></div>
 <div class="full">
-<p class="lead">Проект текстов и визуальных концепций на примере брусники. Для обложки и расчёта себестоимости порции представлены по два варианта.</p>
+<p class="lead">Проект текстов и визуальных концепций на примере брусники. На слайде 9 представлены два варианта расчёта себестоимости порции.</p>
 <div class="tabs" data-group="funnel" role="group" aria-label="Фильтр блоков воронки">
 <button type="button" data-filter="all" aria-pressed="true">Все 16 слайдов</button>
 <button type="button" data-filter="b1" aria-pressed="false">I · Продукт и приготовление (01–03)</button>
@@ -1031,22 +1026,16 @@ section+section{margin-top:clamp(38px,5vw,68px);border-top:1px solid var(--line)
 <article class="slide-card" data-item="b1" id="slide01">
 <div class="slide-body">
 <header class="slide-meta"><span class="num">01</span><span class="slide-tag">Блок I · Продукт и приготовление</span><h4>Обложка</h4></header>
-<div class="board covers"><div class="paper"><small>Вариант 1</small><div class="mock-title">Концентрат морса <span>Брусника</span></div><ul class="copy-list"><li>Гастрономический стандарт HoReCa</li>
+<div class="board"><div class="paper"><small>Заголовок</small><div class="mock-title">Концентрат морса <span>Брусника</span></div></div>
+<div class="bullets"><small>Тезисы</small><ul class="copy-list"><li>Гастрономический стандарт HoReCa</li>
 <li><strong>В 4 раза больше ягоды</strong></li>
-<li>Отборная дикорастущая брусника / Отборная северная ягода</li>
-<li>Без красителей, ароматизаторов и консервантов</li>
-<li><strong>6 кг → 30 л</strong></li>
-<li>Классический морс</li></ul></div>
-<div class="paper"><small>Вариант 2</small><div class="mock-title">Концентрат морса <span>Брусника</span></div><ul class="copy-list"><li>Гастрономический стандарт HoReCa</li>
-<li>Из дикой северной ягоды</li>
-<li><strong>В 4 раза больше ягоды</strong></li>
-<li>Прямой отжим</li>
+<li>Отборная дикорастущая брусника</li>
 <li>Без красителей, ароматизаторов и консервантов</li>
 <li><strong>6 кг → 30 л</strong></li>
 <li>Классический морс</li></ul></div></div>
 <div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">По аналогии с форматом 1,8 кг шеф презентует морс. Визуал переводим в более премиальную ресторанную эстетику — с соответствующим интерьером и подачей напитка.</div></div>
 </div>
-<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide02">Следующий слайд ↓</a></div>
+<div class="under"><a href="#s7">Все блоки ↑</a></div>
 </article>
 
 <article class="slide-card" data-item="b1" id="slide02">
@@ -1058,7 +1047,7 @@ section+section{margin-top:clamp(38px,5vw,68px);border-top:1px solid var(--line)
 <li><strong>Природная ягодная кислинка</strong> и тонкая терпкость в послевкусии</li></ul></div></div>
 <div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">Показываем сам концентрат в процессе налива — его подхватывает барная ложка. Сцена выдержана в эстетике профессиональной ресторанной кухни.</div></div>
 </div>
-<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide03">Следующий слайд ↓</a></div>
+<div class="under"><a href="#s7">Все блоки ↑</a></div>
 </article>
 
 <article class="slide-card" data-item="b1" id="slide03">
@@ -1070,7 +1059,7 @@ section+section{margin-top:clamp(38px,5vw,68px);border-top:1px solid var(--line)
 <li><strong>Совет бренд-шефа:</strong> «Встряхните коробку перед использованием, соедините концентрат с водой и дайте морсу <strong>5 минут</strong> — за это время брусника полностью раскроется, а вкус соберётся и станет насыщенным и цельным».</li></ul></div></div>
 <div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">Живая рабочая сцена на станции бара или кухни. Концентрат из крана наливается в воду. В кадре — лёгкость соединения с водой и красивое растворение.</div></div>
 </div>
-<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide04">Следующий слайд ↓</a></div>
+<div class="under"><a href="#s7">Все блоки ↑</a></div>
 </article>
 
 <article class="slide-card" data-item="b2" id="slide04">
@@ -1083,7 +1072,7 @@ section+section{margin-top:clamp(38px,5vw,68px);border-top:1px solid var(--line)
 <li><strong>Бережная пастеризация:</strong> сохраняем природный цвет и живой аромат ягоды — без красителей и ароматизаторов</li></ul></div></div>
 <div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">По аналогии с форматом 1,8 кг показываем ягоду в природной среде.</div></div>
 </div>
-<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide05">Следующий слайд ↓</a></div>
+<div class="under"><a href="#s7">Все блоки ↑</a></div>
 </article>
 
 <article class="slide-card" data-item="b2" id="slide05">
@@ -1095,7 +1084,7 @@ section+section{margin-top:clamp(38px,5vw,68px);border-top:1px solid var(--line)
 <li><strong>Производственный контроль безопасности:</strong> без пестицидов и тяжёлых металлов, радионуклиды в пределах естественного фона</li></ul></div></div>
 <div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">Концептуально как в формате 1,8 кг, визуально адаптировать под воронку HoReCa.</div></div>
 </div>
-<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide06">Следующий слайд ↓</a></div>
+<div class="under"><a href="#s7">Все блоки ↑</a></div>
 </article>
 
 <article class="slide-card" data-item="b2" id="slide06">
@@ -1107,7 +1096,7 @@ section+section{margin-top:clamp(38px,5vw,68px);border-top:1px solid var(--line)
 <li><strong>Без красителей, ароматизаторов и консервантов</strong></li></ul></div></div>
 <div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">Чистая гастрономическая композиция из компонентов состава.</div></div>
 </div>
-<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide07">Следующий слайд ↓</a></div>
+<div class="under"><a href="#s7">Все блоки ↑</a></div>
 </article>
 
 <article class="slide-card" data-item="b3" id="slide07">
@@ -1120,7 +1109,7 @@ section+section{margin-top:clamp(38px,5vw,68px);border-top:1px solid var(--line)
 <li><strong>Десерты:</strong> натуральные соусы, прослойки и топпинги</li></ul></div></div>
 <div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">Визуализация разных вариантов применения продукта.</div></div>
 </div>
-<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide08">Следующий слайд ↓</a></div>
+<div class="under"><a href="#s7">Все блоки ↑</a></div>
 </article>
 
 <article class="slide-card" data-item="b3" id="slide08">
@@ -1133,7 +1122,7 @@ section+section{margin-top:clamp(38px,5vw,68px);border-top:1px solid var(--line)
 <li><em>Концентрат также допускает более лёгкое разведение — под специфику меню и формат выдачи</em></li></ul></div></div>
 <div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">Наглядная визуализация разных пропорций разведения концентрата.</div></div>
 </div>
-<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide09">Следующий слайд ↓</a></div>
+<div class="under"><a href="#s7">Все блоки ↑</a></div>
 </article>
 
 <article class="slide-card" data-item="b3" id="slide09">
@@ -1148,7 +1137,7 @@ section+section{margin-top:clamp(38px,5vw,68px);border-top:1px solid var(--line)
 <div class="portion"><small>Вариант 2 · Формула</small><h5>Эталонное разведение 1 : 4 · выход 30 л · 50 г на порцию</h5><div class="formula">Цена коробки ÷ 120 = стоимость стакана 250 мл</div><div class="mathline"><b>200 мл →</b> <strong>Цена коробки ÷ 150</strong> <span>(150 стаканов)</span></div><div class="mathline"><b>500 мл →</b> <strong>Цена коробки ÷ 60</strong> <span>(60 бутылок)</span></div><div class="mathline"><b>1 л →</b> <strong>Цена коробки ÷ 30</strong> <span>(30 графинов)</span></div></div></div>
 <div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">Визуализировать калькулятор в виде ресторанной спецификации. Цену коробки не указываем, так как она может меняться. Формулы приводим текстом, чтобы показать принцип расчёта.</div></div>
 </div>
-<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide10">Следующий слайд ↓</a></div>
+<div class="under"><a href="#s7">Все блоки ↑</a></div>
 </article>
 
 <article class="slide-card" data-item="b4" id="slide10">
@@ -1160,7 +1149,7 @@ section+section{margin-top:clamp(38px,5vw,68px);border-top:1px solid var(--line)
 <li><strong>Компактный формат 27 × 19 × 13 см:</strong> удобно размещается на полке с розливом прямо через кран</li></ul></div></div>
 <div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">Коробка на рабочей станции, на фоне — свободная зона горячего цеха.</div></div>
 </div>
-<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide11">Следующий слайд ↓</a></div>
+<div class="under"><a href="#s7">Все блоки ↑</a></div>
 </article>
 
 <article class="slide-card" data-item="b4" id="slide11">
@@ -1172,7 +1161,7 @@ section+section{margin-top:clamp(38px,5vw,68px);border-top:1px solid var(--line)
 <li>Концентрат не окисляется и сохраняет свежий вкус ягоды до последней капли без консервантов</li></ul></div></div>
 <div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">Наглядная визуализация внутреннего пакета внутри коробки Bag-in-Box.</div></div>
 </div>
-<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide12">Следующий слайд ↓</a></div>
+<div class="under"><a href="#s7">Все блоки ↑</a></div>
 </article>
 
 <article class="slide-card" data-item="b5" id="slide12">
@@ -1184,7 +1173,7 @@ section+section{margin-top:clamp(38px,5vw,68px);border-top:1px solid var(--line)
 <li><strong>Гарантия того самого вкуса</strong> от партии к партии</li></ul></div></div>
 <div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">По аналогии с форматом 1,8 кг — стол в ресторане, ресторанная подача, момент налива напитка.</div></div>
 </div>
-<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide13">Следующий слайд ↓</a></div>
+<div class="under"><a href="#s7">Все блоки ↑</a></div>
 </article>
 
 <article class="slide-card" data-item="b5" id="slide13">
@@ -1194,7 +1183,7 @@ section+section{margin-top:clamp(38px,5vw,68px);border-top:1px solid var(--line)
 <div class="bullets"><small>Тезисы</small><ul class="copy-list"><li><strong>Проверенная лояльность гостей:</strong> вкус, который уже завоевал доверие широкой аудитории</li></ul></div></div>
 <div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note"><strong>Графикой визуализировать 2–3 реальных отзыва.</strong> Блок с отзывами займёт значительную часть слайда. На фоновом изображении — выпитый до дна бокал, рядом аккуратная рука бармена или официанта ставит свежий полный бокал.</div></div>
 </div>
-<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide14">Следующий слайд ↓</a></div>
+<div class="under"><a href="#s7">Все блоки ↑</a></div>
 </article>
 
 <article class="slide-card" data-item="b5" id="slide14">
@@ -1204,7 +1193,7 @@ section+section{margin-top:clamp(38px,5vw,68px);border-top:1px solid var(--line)
 <div class="bullets"><small>Тезисы</small><ul class="copy-list"><li><strong>Дегустация и проработка:</strong> оцените вкус, текстуру и поведение основы в напитках и гастрономии до перехода на формат 6 кг</li></ul></div></div>
 <div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">Шеф ставит на стойку коробку 1,8 кг. Рядом на поверхности уже стоит коробка 6 кг.</div></div>
 </div>
-<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide15">Следующий слайд ↓</a></div>
+<div class="under"><a href="#s7">Все блоки ↑</a></div>
 </article>
 
 <article class="slide-card" data-item="b5" id="slide15">
@@ -1215,7 +1204,7 @@ section+section{margin-top:clamp(38px,5vw,68px);border-top:1px solid var(--line)
 <li>Единая технология и формат Bag-in-Box для всей линейки</li></ul></div></div>
 <div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">Вся линейка концентратов. Каждый вкус представлен в паре «коробка + готовый морс».</div></div>
 </div>
-<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide16">Следующий слайд ↓</a></div>
+<div class="under"><a href="#s7">Все блоки ↑</a></div>
 </article>
 
 <article class="slide-card" data-item="b5" id="slide16">
