@@ -323,7 +323,7 @@ section+section{margin-top:clamp(38px,5vw,68px);border-top:1px solid var(--line)
     <a href="#s4"><span>04</span>Стабильность</a>
     <a href="#s5"><span>05</span>Кухня и упаковка</a>
     <a href="#s6"><span>06</span>Позиционирование</a>
-    <a href="#s7"><span>07</span>Воронка из 16 слайдов</a>
+    <a href="#s7"><span>07</span>Архитектура воронки</a>
     </nav>
   <div class="side-foot"><button onclick="window.print()">Сохранить PDF</button><a href="#top">Наверх ↑</a></div></aside>
 <div class="veil" id="veil" aria-hidden="true"></div>
@@ -978,254 +978,261 @@ section+section{margin-top:clamp(38px,5vw,68px);border-top:1px solid var(--line)
 
   <!-- 07 ВОРОНКА (16 СЛАЙДОВ) -->
   <section id="s7">
-    <div class="inside">
-      <div class="eyebrow"><span>07</span><h2>Продающая воронка</h2></div>
-      <h3>Архитектура из 16 динамичных экранов (HoReCa · 6 кг и 4 × 6 кг)</h3>
-      <div class="digest">
-        <p class="digest-text">Единая воронка для 6 кг и 4 × 6 кг по правилу «1 экран = 1 мысль» без повторов слов внутри слайдов. Выделены отдельные экраны для сроков, компактности и использования основы в других напитках меню. Пример — классическая брусника (ориентир проработки 1:4).</p>
-        <button class="expand-btn" type="button">Развернуть раздел +</button>
-      </div>
-      <div class="full">
-        <p class="lead">Воронка проработана целиком на примере классической брусники и едина для комплектаций <strong>6 кг</strong> и <strong>4 × 6 кг</strong>. Каждый экран решает ровно одну задачу из иерархии аргументов — лаконично, на экспертном языке HoReCa и без текстовой перегрузки.</p>
+<style>
+#s7 .board{grid-template-columns:minmax(0, .92fr) minmax(0,1.08fr)}
+#s7 .board.covers{grid-template-columns:repeat(2,minmax(0,1fr))}
+#s7 .mock-title{font-size:clamp(26px,3.55cqw,45px);line-height:1.14;hyphens:auto}
+#s7 .long-title .mock-title{font-size:clamp(25px,3.1cqw,38px)}
+#s7 .copy-list{padding:0;list-style:none;font-weight:500;font-size:16px;line-height:1.52}
+#s7 .copy-list strong{font-weight:780}
+#s7 .copy-list li{padding:12px 0;overflow-wrap:anywhere}
+#s7 .copy-list li+li{border-top:1px solid var(--line)}
+#s7 .copy-list li:first-child{padding-top:0}#s7 .copy-list li:last-child{padding-bottom:0}
+#s7 .mock-sub{font-size:clamp(17px,2cqw,21px);line-height:1.38;margin-top:18px}
+#s7 .covers .mock-title span{display:block}
+#s7 .covers .paper{background:linear-gradient(150deg,#f0e9df,#f8f4ec)}
+#s7 .covers .copy-list{margin-top:20px}#s7 .covers li{padding:9px 0}
+#s7 .covers li:nth-last-child(2){font-size:clamp(25px,3.2cqw,36px);color:var(--red);padding-bottom:0}
+#s7 .covers li:last-child{border:0;padding-top:0}
+#s7 .covers small,#s7 .portion small{color:var(--red)}
+#s7 .portion{grid-column:1/-1;background:transparent;border:1px solid var(--line);break-inside:avoid}
+#s7 .portion h5{font-size:clamp(17px,2.2cqw,23px);margin:0 0 16px}
+#s7 .portion th{text-transform:none;display:table-cell;font:inherit;font-weight:700;color:var(--muted);text-align:left}
+#s7 .portion th,#s7 .portion td{padding:12px 10px 12px 0;line-height:1.4}
+#s7 .portion tr:last-child td{border:0}
+#s7 .portion td:last-child{font-weight:750;color:var(--red)}
+#s7 .portion .base td{background:#f1ebe1;font-weight:750}
+#s7 .formula{font-size:clamp(23px,3.3cqw,40px);font-weight:800;line-height:1.19;padding:20px;border-radius:12px;color:var(--red);background:#f1ebe1;text-wrap:balance}
+#s7 .mathline{display:flex;flex-wrap:wrap;gap:5px 12px;padding:14px 0;font-size:16px;align-items:baseline}
+#s7 .mathline+.mathline{border-top:1px solid var(--line)}#s7 .mathline:last-child{padding-bottom:0}
+#s7 .mathline span{color:var(--muted);font-size:14px}
+#s7 .visual{grid-template-columns:minmax(152px,23%) minmax(0,1fr)}
+#s7 .visual small{overflow-wrap:normal;hyphens:none}#s7 .vis-note{line-height:1.55}
+@media screen and (max-width:940px){#s7 .board,#s7 .board.covers,#s7 .visual{grid-template-columns:minmax(0,1fr)}#s7 .portion td{padding:6px 0}#s7 .portion td::before{content:attr(data-label);display:block;font-weight:650;font-size:12px;color:var(--muted)}#s7 .portion .base td{background:transparent}#s7 .portion td:first-child{font-weight:760}#s7 .portion td:first-child::before{display:none}}
+@media print{#s7 .mock-title{font-size:18pt}#s7 .copy-list,#s7 .vis-note{font-size:10pt}#s7 .copy-list li{padding:5px 0}#slide09{break-inside:auto}#s7 .portion{padding:12px}#s7 .portion th,#s7 .portion td{padding:6px}#s7 .formula{font-size:16pt}}
+</style>
+<div class="inside">
+<div class="eyebrow"><span>07</span><h2>Архитектура воронки</h2></div>
+<h3>16 слайдов · HoReCa · 6 кг и 4 × 6 кг</h3>
+<div class="digest"><p class="digest-text">Концентрат морса «Брусника». От знакомства со вкусом и технологией производства до расчёта себестоимости порции, первой пробы и регулярных поставок.</p><button class="expand-btn" type="button">Развернуть раздел +</button></div>
+<div class="full">
+<p class="lead">Проект текстов и визуальных концепций на примере брусники. Для обложки и расчёта себестоимости порции представлены по два варианта.</p>
+<div class="tabs" data-group="funnel" role="group" aria-label="Фильтр блоков воронки">
+<button type="button" data-filter="all" aria-pressed="true">Все 16 слайдов</button>
+<button type="button" data-filter="b1" aria-pressed="false">I · Продукт и приготовление (01–03)</button>
+<button type="button" data-filter="b2" aria-pressed="false">II · Производство и состав (04–06)</button>
+<button type="button" data-filter="b3" aria-pressed="false">III · Применение и расчёт (07–09)</button>
+<button type="button" data-filter="b4" aria-pressed="false">IV · Хранение и упаковка (10–11)</button>
+<button type="button" data-filter="b5" aria-pressed="false">V · Бренд и сотрудничество (12–16)</button>
+</div>
+<div class="view"><strong>Слайды</strong><div><button id="allcopy" aria-pressed="false">Только текст</button><button id="allnotes" aria-pressed="true">С пояснениями</button></div></div>
+<div class="jump"><div role="navigation" aria-label="К слайду"><a href="#slide01" title="Обложка" aria-label="01 · Обложка">01</a><a href="#slide02" title="Вкус и текстура" aria-label="02 · Вкус и текстура">02</a><a href="#slide03" title="Приготовление морса" aria-label="03 · Приготовление морса">03</a><a href="#slide04" title="Отбор и переработка ягоды" aria-label="04 · Отбор и переработка ягоды">04</a><a href="#slide05" title="Контроль каждой партии" aria-label="05 · Контроль каждой партии">05</a><a href="#slide06" title="Состав" aria-label="06 · Состав">06</a><a href="#slide07" title="Напитки и гастрономия" aria-label="07 · Напитки и гастрономия">07</a><a href="#slide08" title="Пропорции и подача" aria-label="08 · Пропорции и подача">08</a><a href="#slide09" title="Расчёт себестоимости порции" aria-label="09 · Расчёт себестоимости порции">09</a><a href="#slide10" title="Хранение на рабочей станции" aria-label="10 · Хранение на рабочей станции">10</a><a href="#slide11" title="Устройство Bag-in-Box" aria-label="11 · Устройство Bag-in-Box">11</a><a href="#slide12" title="Опыт производителя" aria-label="12 · Опыт производителя">12</a><a href="#slide13" title="Рейтинг и отзывы" aria-label="13 · Рейтинг и отзывы">13</a><a href="#slide14" title="Первая проба" aria-label="14 · Первая проба">14</a><a href="#slide15" title="Линейка вкусов" aria-label="15 · Линейка вкусов">15</a><a href="#slide16" title="Поддержка и поставки" aria-label="16 · Поддержка и поставки">16</a></div><span></span></div>
+<div class="funnel-list" id="funnelList">
+<article class="slide-card" data-item="b1" id="slide01">
+<div class="slide-body">
+<header class="slide-meta"><span class="num">01</span><span class="slide-tag">Блок I · Продукт и приготовление</span><h4>Обложка</h4></header>
+<div class="board covers"><div class="paper"><small>Вариант 1</small><div class="mock-title">Концентрат морса <span>Брусника</span></div><ul class="copy-list"><li>Гастрономический стандарт HoReCa</li>
+<li><strong>В 4 раза больше ягоды</strong></li>
+<li>Отборная дикорастущая брусника / Отборная северная ягода</li>
+<li>Без красителей, ароматизаторов и консервантов</li>
+<li><strong>6 кг → 30 л</strong></li>
+<li>Классический морс</li></ul></div>
+<div class="paper"><small>Вариант 2</small><div class="mock-title">Концентрат морса <span>Брусника</span></div><ul class="copy-list"><li>Гастрономический стандарт HoReCa</li>
+<li>Из дикой северной ягоды</li>
+<li><strong>В 4 раза больше ягоды</strong></li>
+<li>Прямой отжим</li>
+<li>Без красителей, ароматизаторов и консервантов</li>
+<li><strong>6 кг → 30 л</strong></li>
+<li>Классический морс</li></ul></div></div>
+<div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">По аналогии с форматом 1,8 кг шеф презентует морс. Визуал переводим в более премиальную ресторанную эстетику — с соответствующим интерьером и подачей напитка.</div></div>
+</div>
+<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide02">Следующий слайд ↓</a></div>
+</article>
 
-        <div class="tabs" data-group="funnel" role="group" aria-label="Фильтр блоков воронки">
-          <button type="button" data-filter="all" aria-pressed="true">Все 16 слайдов</button>
-          <button type="button" data-filter="b1" aria-pressed="false">I · Продукт и состав (01–03)</button>
-          <button type="button" data-filter="b2" aria-pressed="false">II · Производство и контроль (04–05)</button>
-          <button type="button" data-filter="b3" aria-pressed="false">III · Калибровка и регламент (06–08)</button>
-          <button type="button" data-filter="b4" aria-pressed="false">IV · Выход, кухня и хранение (09–14)</button>
-          <button type="button" data-filter="b5" aria-pressed="false">V · Меню и линейка (15–16)</button>
-        </div>
+<article class="slide-card" data-item="b1" id="slide02">
+<div class="slide-body">
+<header class="slide-meta"><span class="num">02</span><span class="slide-tag">Блок I · Продукт и приготовление</span><h4>Вкус и текстура</h4></header>
+<div class="board"><div class="paper"><small>Заголовок</small><div class="mock-title">Живой вкус <span>спелой брусники</span></div></div>
+<div class="bullets"><small>Тезисы</small><ul class="copy-list"><li><strong>В 4 раза больше ягод</strong>, чем в обычном морсе</li>
+<li><strong>В основе — цельная протёртая брусника</strong> с бархатистой мякотью</li>
+<li><strong>Природная ягодная кислинка</strong> и тонкая терпкость в послевкусии</li></ul></div></div>
+<div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">Показываем сам концентрат в процессе налива — его подхватывает барная ложка. Сцена выдержана в эстетике профессиональной ресторанной кухни.</div></div>
+</div>
+<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide03">Следующий слайд ↓</a></div>
+</article>
 
-        <div class="view"><strong>Воронка</strong><div><button id="allcopy" aria-pressed="false">Только текст</button><button id="allnotes" aria-pressed="true">С пояснениями</button></div></div><div class="jump"><div role="navigation" aria-label="К слайду"><a href="#slide01" title="Обложка" aria-label="01 · Обложка">01</a><a href="#slide02" title="Органолептика" aria-label="02 · Органолептика">02</a><a href="#slide03" title="Состав" aria-label="03 · Состав">03</a><a href="#slide04" title="Производство" aria-label="04 · Производство">04</a><a href="#slide05" title="Стабильность между поставками" aria-label="05 · Стабильность между поставками">05</a><a href="#slide06" title="Калибровка плотности" aria-label="06 · Калибровка плотности">06</a><a href="#slide07" title="Воспроизводимость стандарта" aria-label="07 · Воспроизводимость стандарта">07</a><a href="#slide08" title="Регламент приготовления и первой пробы" aria-label="08 · Регламент приготовления и первой пробы">08</a><a href="#slide09" title="Выход с 1 коробки" aria-label="09 · Выход с 1 коробки">09</a><a href="#slide10" title="Управление объёмом" aria-label="10 · Управление объёмом">10</a><a href="#slide11" title="Ресурсы кухни" aria-label="11 · Ресурсы кухни">11</a><a href="#slide12" title="Консистенция и дозирование" aria-label="12 · Консистенция и дозирование">12</a><a href="#slide13" title="Сроки и сохранность" aria-label="13 · Сроки и сохранность">13</a><a href="#slide14" title="Компактность и размещение" aria-label="14 · Компактность и размещение">14</a><a href="#slide15" title="Использование как основы для других напитков" aria-label="15 · Использование как основы для других напитков">15</a><a href="#slide16" title="Линейка пяти вкусов" aria-label="16 · Линейка пяти вкусов">16</a></div><span></span></div><div class="funnel-list" id="funnelList">
-          <!-- 01 -->
-          <article class="slide-card" data-item="b1" id="slide01">
-            <div class="slide-body">
-              <header class="slide-meta"><span class="num">01</span><span class="slide-tag">Блок I · Идентификация</span><h4>Обложка</h4>
-              </header>
-              <div class="goal"><small>Задача</small><p>Мгновенно идентифицировать продукт, профессиональный формат, вкус и объём.</p></div>
-              <div class="board"><div class="paper"><small>Заголовок</small><div class="mock-title">Концентрат морса <span style="display:block">Брусника</span></div></div><div class="bullets"><small>Тезисы</small><ul class="slide-bullets"><li><code>HoReCa</code> <em>(отдельный маркер)</em></li><li><code>6 кг → 30 л морса</code> <em>(для комплекта: <code>4 × 6 кг → 120 л</code> с пометкой «30 л из 1 коробки»)</em></li><li>Прямой отжим с мякотью</li></ul><div class="notes"><span class="mock-badge">HoReCa</span>
-                <ul class="mock-points">
-                  <li>6 кг → 30 л морса</li>
-                  <li>Прямой отжим с мякотью</li>
-                </ul>
-              <div class="mock-foot">Для набора: 4 × 6 кг → 120 л</div>
-            </div></div></div><div class="visual"><small>Визуал</small><div class="vis-note">Ресторанная среда — прозрачный стакан готового напитка и коробка 6 кг с видимым краном (у комплекта — 4 коробки в едином масштабе). Формат упаковки читается визуально, без дублирования в тексте.</div></div>
-            </div>
-          <div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide02">Следующий слайд ↓</a></div></article>
+<article class="slide-card" data-item="b1" id="slide03">
+<div class="slide-body">
+<header class="slide-meta"><span class="num">03</span><span class="slide-tag">Блок I · Продукт и приготовление</span><h4>Приготовление морса</h4></header>
+<div class="board long-title"><div class="paper"><small>Заголовок</small><div class="mock-title">Мгновенно растворяется и превращается в морс, <span>готовый к подаче</span></div></div>
+<div class="bullets"><small>Тезисы</small><ul class="copy-list"><li><strong>Точное дозирование через кран:</strong> легко отмерять нужную граммовку по техкарте</li>
+<li><strong>Разведение в холодной воде:</strong> концентрат равномерно распределяется по всему объёму напитка, не требуя нагрева</li>
+<li><strong>Совет бренд-шефа:</strong> «Встряхните коробку перед использованием, соедините концентрат с водой и дайте морсу <strong>5 минут</strong> — за это время брусника полностью раскроется, а вкус соберётся и станет насыщенным и цельным».</li></ul></div></div>
+<div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">Живая рабочая сцена на станции бара или кухни. Концентрат из крана наливается в воду. В кадре — лёгкость соединения с водой и красивое растворение.</div></div>
+</div>
+<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide04">Следующий слайд ↓</a></div>
+</article>
 
-          <!-- 02 -->
-          <article class="slide-card" data-item="b1" id="slide02">
-            <div class="slide-body">
-              <header class="slide-meta"><span class="num">02</span><span class="slide-tag">Блок I · Органолептика</span><h4>Органолептика</h4>
-              </header>
-              <div class="goal"><small>Задача</small><p>Дать внятный дегустационный профиль конкретной ягоды.</p></div>
-              <div class="board"><div class="paper"><small>Заголовок</small><div class="mock-title">Вкус дикорастущей <span>брусники</span></div><div class="mock-sub">В основе — протёртая ягода</div>
-                </div><div class="bullets"><small>Тезисы</small><ul class="slide-bullets"><li><strong>Ароматика:</strong> природная, сохраняется в готовом напитке</li><li><strong>Профиль:</strong> таёжная кислинка и мягкая горчинка в послевкусии</li><li><strong>Текстура:</strong> однородная, с бархатистой мякотью</li><li><em>Концентрат · требует разведения водой</em></li></ul><div class="notes"><ul class="mock-points">
-                  <li>Ароматика: природная, сохраняется в напитке</li>
-                  <li>Профиль: таёжная кислинка, мягкая горчинка</li>
-                  <li>Текстура: бархатистая мякоть</li>
-                </ul>
-              <div class="mock-foot">Концентрат · требует разведения водой</div>
-            </div></div></div><div class="visual"><small>Визуал</small><div class="vis-note">Крупный план напитка в прозрачном стекле на просвет (видны цвет и однородная мякоть), рядом несколько свежих ягод в сдержанной подаче. <em>Адаптируется под каждый из 5 вкусов.</em></div></div>
-            </div>
-          <div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide03">Следующий слайд ↓</a></div></article>
+<article class="slide-card" data-item="b2" id="slide04">
+<div class="slide-body">
+<header class="slide-meta"><span class="num">04</span><span class="slide-tag">Блок II · Производство и состав</span><h4>Отбор и переработка ягоды</h4></header>
+<div class="board"><div class="paper"><small>Заголовок</small><div class="mock-title">Стабильность начинается <span>с ягоды</span></div><div class="mock-sub">Один и тот же вкус — от первой дегустации до сотой поставки</div></div>
+<div class="bullets"><small>Тезисы</small><ul class="copy-list"><li><strong>Сбор в пик сезона:</strong> собираем спелую дикорастущую бруснику и формируем собственный сырьевой резерв</li>
+<li><strong>Электронная очистка и шоковая заморозка при −35 °C:</strong> бережно очищаем ягоду и сохраняем природную свежесть лесного сбора</li>
+<li><strong>Тонкое протирание и фильтрация:</strong> выводим однородную текстуру с бархатистой ягодной мякотью</li>
+<li><strong>Бережная пастеризация:</strong> сохраняем природный цвет и живой аромат ягоды — без красителей и ароматизаторов</li></ul></div></div>
+<div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">По аналогии с форматом 1,8 кг показываем ягоду в природной среде.</div></div>
+</div>
+<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide05">Следующий слайд ↓</a></div>
+</article>
 
-          <!-- 03 -->
-          <article class="slide-card" data-item="b1" id="slide03">
-            <div class="slide-body">
-              <header class="slide-meta"><span class="num">03</span><span class="slide-tag">Блок I · Состав</span><h4>Состав</h4>
-              </header>
-              <div class="goal"><small>Задача</small><p>Подтвердить чистоту и прозрачность ингредиентов до покупки.</p></div>
-              <div class="board"><div class="paper"><small>Заголовок</small><div class="mock-title">Чистый <span>состав</span></div></div><div class="bullets"><small>Тезисы</small><ul class="slide-bullets"><li>Брусничный сок прямого отжима с мякотью</li><li>Сахар и вода</li><li>Без красителей, ароматизаторов, консервантов <em>(для облепихи — с указанием лимонной кислоты по маркировке)</em></li></ul><div class="notes"><ul class="mock-points">
-                  <li>Брусничный сок прямого отжима с мякотью</li>
-                  <li>Сахар и вода</li>
-                  <li>Без красителей, ароматизаторов, консервантов</li>
-                </ul>
-              <div class="mock-foot">Строго по маркировке вкуса</div>
-            </div></div></div><div class="visual"><small>Визуал</small><div class="vis-note">Визуализация компонентов состава в производственной среде.</div></div>
-            </div>
-          <div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide04">Следующий слайд ↓</a></div></article>
+<article class="slide-card" data-item="b2" id="slide05">
+<div class="slide-body">
+<header class="slide-meta"><span class="num">05</span><span class="slide-tag">Блок II · Производство и состав</span><h4>Контроль каждой партии</h4></header>
+<div class="board long-title"><div class="paper"><small>Заголовок</small><div class="mock-title">Лабораторный контроль и дегустация <span>каждой партии</span></div></div>
+<div class="bullets"><small>Тезисы</small><ul class="copy-list"><li><strong>Ежедневный контроль:</strong> проверяем °Brix, кислотность, цвет, аромат и вкус каждой партии</li>
+<li><strong>Обязательная дегустация технологами</strong> перед розливом</li>
+<li><strong>Производственный контроль безопасности:</strong> без пестицидов и тяжёлых металлов, радионуклиды в пределах естественного фона</li></ul></div></div>
+<div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">Концептуально как в формате 1,8 кг, визуально адаптировать под воронку HoReCa.</div></div>
+</div>
+<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide06">Следующий слайд ↓</a></div>
+</article>
 
-          <!-- 04 -->
-          <article class="slide-card" data-item="b2" id="slide04">
-            <div class="slide-body">
-              <header class="slide-meta"><span class="num">04</span><span class="slide-tag">Блок II · Производство</span><h4>Производство</h4>
-              </header>
-              <div class="goal"><small>Задача</small><p>Показать технологическую цепочку, которая снимает зависимость от сезонности и колебаний качества сырья.</p></div>
-              <div class="board"><div class="paper"><small>Заголовок</small><div class="mock-title">От сбора <span>до концентрата</span></div></div><div class="bullets"><small>Тезисы</small><ul class="slide-bullets"><li><strong>01</strong> · Сбор дикорастущей брусники в пик сезона</li><li><strong>02</strong> · Электронная очистка и шоковая заморозка при −35 °C</li><li><strong>03</strong> · Протирание и фильтрация для однородной текстуры</li><li><strong>04</strong> · Бережная низкотемпературная пастеризация</li></ul><div class="notes"><ul class="mock-points"><li>01 · Сбор дикорастущей брусники в пик сезона</li><li>02 · Электронная очистка и шоковая заморозка при −35 °C</li><li>03 · Протирание и фильтрация</li><li>04 · Бережная пастеризация</li></ul>
-              </div></div></div><div class="visual"><small>Визуал</small><div class="vis-note"><strong>Вариант 1 · Отбор.</strong> Брусника движется по линии сортировки. В кадре видно, как от потока спелых ягод отделяются листья и повреждённые ягоды.<br><br><strong>Вариант 2 · Сбор.</strong> Сбор дикорастущей брусники в северном лесу.</div></div>
-            </div>
-          <div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide05">Следующий слайд ↓</a></div></article>
+<article class="slide-card" data-item="b2" id="slide06">
+<div class="slide-body">
+<header class="slide-meta"><span class="num">06</span><span class="slide-tag">Блок II · Производство и состав</span><h4>Состав</h4></header>
+<div class="board"><div class="paper"><small>Заголовок</small><div class="mock-title"><span>100%</span> чистый состав</div><div class="mock-sub">Отборное натуральное сырьё — фундамент вкуса</div></div>
+<div class="bullets"><small>Тезисы</small><ul class="copy-list"><li><strong>Брусничный сок прямого отжима с мякотью</strong> — максимум живой ягоды в основе</li>
+<li><strong>Сахар и вода</strong> — выверенный баланс природной кислинки и сладости</li>
+<li><strong>Без красителей, ароматизаторов и консервантов</strong></li></ul></div></div>
+<div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">Чистая гастрономическая композиция из компонентов состава.</div></div>
+</div>
+<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide07">Следующий слайд ↓</a></div>
+</article>
 
-          <!-- 05 -->
-          <article class="slide-card" data-item="b2" id="slide05">
-            <div class="slide-body">
-              <header class="slide-meta"><span class="num">05</span><span class="slide-tag">Блок II · Стабильность между поставками</span><h4>Стабильность между поставками</h4>
-              </header>
-              <div class="goal"><small>Задача</small><p>Связать контроль каждой партии с задачей шефа — сохранять утверждённый вкус морса при одной и той же закладке, в том числе при смене урожая.</p></div>
-              <div class="board"><div class="paper"><small>Заголовок</small><div class="mock-title">Контроль <span>каждой партии</span></div></div><div class="bullets"><small>Тезисы</small><ul class="slide-bullets"><li><strong>Поддерживаем целевой вкусовой профиль брусники</strong> от партии к партии</li><li>У каждой партии концентрата проверяем <strong>вкус, цвет и запах</strong></li><li>Измеряем <strong>содержание растворимых сухих веществ (°Brix) и кислотность</strong>. Сверяем показатели с заданными для рецептуры значениями</li><li>Результаты лабораторного контроля фиксируем в <strong>протоколах испытаний</strong></li></ul><div class="notes"><ul class="mock-points"><li>Поддерживаем целевой вкусовой профиль брусники от партии к партии</li><li>Проверяем вкус, цвет и запах концентрата, измеряем °Brix и кислотность</li><li>Лабораторный контроль подтверждают протоколы испытаний</li></ul></div></div></div><div class="visual"><small>Визуал</small><div class="vis-note">В стилистике розничной серии. На переднем плане — пробирка с пробой брусничного концентрата в руке специалиста. Рядом — протоколы лабораторных испытаний.</div></div>
-            </div>
-          <div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide06">Следующий слайд ↓</a></div></article>
+<article class="slide-card" data-item="b3" id="slide07">
+<div class="slide-body">
+<header class="slide-meta"><span class="num">07</span><span class="slide-tag">Блок III · Применение и расчёт</span><h4>Напитки и гастрономия</h4></header>
+<div class="board long-title"><div class="paper"><small>Заголовок</small><div class="mock-title">Ягодная основа <span>для напитков и гастрономии</span></div><div class="mock-sub">Выверенная профессиональная база — простор для авторских решений</div></div>
+<div class="bullets"><small>Тезисы</small><ul class="copy-list"><li><strong>Барная карта:</strong> холодные и горячие напитки, лимонады, авторские чаи, согревающие миксы и коктейли</li>
+<li><strong>Горячий цех:</strong> ягодные соусы, глазури и редукции к основным блюдам</li>
+<li><strong>Холодный цех:</strong> яркие ягодные заправки</li>
+<li><strong>Десерты:</strong> натуральные соусы, прослойки и топпинги</li></ul></div></div>
+<div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">Визуализация разных вариантов применения продукта.</div></div>
+</div>
+<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide08">Следующий слайд ↓</a></div>
+</article>
 
-          <!-- 06 -->
-          <article class="slide-card" data-item="b3" id="slide06">
-            <div class="slide-body">
-              <header class="slide-meta"><span class="num">06</span><span class="slide-tag">Блок III · Калибровка</span><h4>Калибровка плотности</h4>
-              </header>
-              <div class="goal"><small>Задача</small><p>Показать рабочий диапазон разведения как инструмент настройки под формат подачи заведения.</p></div>
-              <div class="board"><div class="paper"><small>Заголовок</small><div class="mock-title">Калибровка плотности <span>под формат подачи</span></div></div><div class="bullets"><small>Тезисы</small><ul class="slide-bullets"><li><strong>1:3</strong> <em>(24 л)</em> — высокая насыщенность</li><li><strong>1:4</strong> <em>(30 л)</em> — средний баланс</li><li><strong>1:5</strong> <em>(36 л)</em> — лёгкий профиль</li><li><em>Выбор пропорции остаётся за заведением и задаёт единый стандарт меню</em></li></ul><div class="notes"><div class="mini-cal">
-                  <div><i class="d1"></i><strong>1:3</strong><span>24 л</span></div>
-                  <div><i class="d2"></i><strong>1:4</strong><span>30 л</span></div>
-                  <div><i class="d3"></i><strong>1:5</strong><span>36 л</span></div>
-                </div>
-              <div class="mock-foot">Выбор пропорции — за заведением</div>
-            </div></div></div><div class="visual"><small>Визуал</small><div class="vis-note">Дегустационная линейка с тремя образцами разной насыщенности на нейтральном рабочем столе, подпись коэффициента и расчётного выхода под каждым — без привязки к конкретным типам блюд или форматам зала.</div></div>
-            </div>
-          <div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide07">Следующий слайд ↓</a></div></article>
+<article class="slide-card" data-item="b3" id="slide08">
+<div class="slide-body">
+<header class="slide-meta"><span class="num">08</span><span class="slide-tag">Блок III · Применение и расчёт</span><h4>Пропорции и подача</h4></header>
+<div class="board"><div class="paper"><small>Заголовок</small><div class="mock-title">Один концентрат — <span>разные форматы подачи</span></div></div>
+<div class="bullets"><small>Тезисы</small><ul class="copy-list"><li><strong>1 : 3 (24 л)</strong> — яркий, насыщенный вкус для ресторанной подачи а-ля карт</li>
+<li><strong>1 : 4 (30 л)</strong> — классический морс с выверенным балансом кислинки и сладости для барной карты</li>
+<li><strong>1 : 5 (36 л)</strong> — лёгкий освежающий морс для шведских столов, отельных завтраков и бизнес-ланчей</li>
+<li><em>Концентрат также допускает более лёгкое разведение — под специфику меню и формат выдачи</em></li></ul></div></div>
+<div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">Наглядная визуализация разных пропорций разведения концентрата.</div></div>
+</div>
+<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide09">Следующий слайд ↓</a></div>
+</article>
 
-          <!-- 07 -->
-          <article class="slide-card" data-item="b3" id="slide07">
-            <div class="slide-body">
-              <header class="slide-meta"><span class="num">07</span><span class="slide-tag">Блок III · Повторяемость</span><h4>Воспроизводимость стандарта</h4>
-              </header>
-              <div class="goal"><small>Задача</small><p>Показать, как утверждённый напиток сохраняет одинаковый вкус независимо от исполнителя.</p></div>
-              <div class="board"><div class="paper"><small>Заголовок</small><div class="mock-title">Стандарт меню <span>без зависимости от исполнителя</span></div></div><div class="bullets"><small>Тезисы</small><ul class="slide-bullets"><li><strong>Выверенный баланс кислоты и сладости:</strong> исключена ручная подгонка сахара</li><li><strong>Точная весовая техкарта:</strong> пропорция в граммах и миллилитрах</li><li><strong>Масштабирование:</strong> одинаковый результат в разных сменах и точках сети</li></ul><div class="notes"><ul class="mock-points">
-                  <li>Выверенный баланс кислоты и сладости</li>
-                  <li>Точная весовая техкарта</li>
-                  <li>Масштабирование в сменах и сети</li>
-                </ul>
-              <div class="mock-foot">Пропорция в граммах и миллилитрах</div>
-            </div></div></div><div class="visual"><small>Визуал</small><div class="vis-note">Лист технологической карты рядом с цифровыми весами и готовым графином — акцент на системности процесса.</div></div>
-            </div>
-          <div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide08">Следующий слайд ↓</a></div></article>
+<article class="slide-card" data-item="b3" id="slide09">
+<div class="slide-body">
+<header class="slide-meta"><span class="num">09</span><span class="slide-tag">Блок III · Применение и расчёт</span><h4>Расчёт себестоимости порции</h4></header>
+<div class="board"><div class="paper"><small>Заголовок</small><div class="mock-title">Прозрачность <span>ценообразования</span></div><div class="mock-sub">Прямой расчёт себестоимости — без технологических потерь и скрытых издержек</div></div>
+<div class="bullets"><small>Тезисы</small><ul class="copy-list"><li><strong>100% полезный выход:</strong> весь объём коробки уходит в готовый напиток</li>
+<li><strong>Без скрытых ресурсов:</strong> не задействует мощности плиты, электроэнергию и рабочие часы кухни</li></ul></div><div class="portion"><small>Вариант 1 · Ресторанная спецификация</small><h5>Расчёт при разведении 1 : 4 · выход 30 л</h5><table><thead><tr><th scope="col">Формат подачи</th><th scope="col">Расход концентрата</th><th scope="col">Выход с 1 коробки</th><th scope="col">Себестоимость порции</th></tr></thead><tbody><tr><td data-label="Формат подачи">Стакан 200 мл</td><td data-label="Расход концентрата">40 г</td><td data-label="Выход с 1 коробки">150 порций</td><td data-label="Себестоимость порции">Цена коробки ÷ 150</td></tr>
+<tr class="base"><td data-label="Формат подачи">Стакан 250 мл</td><td data-label="Расход концентрата">50 г</td><td data-label="Выход с 1 коробки">120 порций</td><td data-label="Себестоимость порции">Цена коробки ÷ 120</td></tr>
+<tr><td data-label="Формат подачи">Бутылка 500 мл</td><td data-label="Расход концентрата">100 г</td><td data-label="Выход с 1 коробки">60 шт.</td><td data-label="Себестоимость порции">Цена коробки ÷ 60</td></tr>
+<tr><td data-label="Формат подачи">Графин 1 л</td><td data-label="Расход концентрата">200 г</td><td data-label="Выход с 1 коробки">30 шт.</td><td data-label="Себестоимость порции">Цена коробки ÷ 30</td></tr></tbody></table></div>
+<div class="portion"><small>Вариант 2 · Формула</small><h5>Эталонное разведение 1 : 4 · выход 30 л · 50 г на порцию</h5><div class="formula">Цена коробки ÷ 120 = стоимость стакана 250 мл</div><div class="mathline"><b>200 мл →</b> <strong>Цена коробки ÷ 150</strong> <span>(150 стаканов)</span></div><div class="mathline"><b>500 мл →</b> <strong>Цена коробки ÷ 60</strong> <span>(60 бутылок)</span></div><div class="mathline"><b>1 л →</b> <strong>Цена коробки ÷ 30</strong> <span>(30 графинов)</span></div></div></div>
+<div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">Визуализировать калькулятор в виде ресторанной спецификации. Цену коробки не указываем, так как она может меняться. Формулы приводим текстом, чтобы показать принцип расчёта.</div></div>
+</div>
+<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide10">Следующий слайд ↓</a></div>
+</article>
 
-          <!-- 08 -->
-          <article class="slide-card" data-item="b3" id="slide08">
-            <div class="slide-body">
-              <header class="slide-meta"><span class="num">08</span><span class="slide-tag">Блок III · Первая проба</span><h4>Регламент приготовления и первой пробы</h4>
-              </header>
-              <div class="goal"><small>Задача</small><p>Дать точную рецептуру на один стакан и указать, когда оценивать вкус. Одинаковая выдержка позволяет шефу сравнивать разные пропорции в сопоставимых условиях.</p></div>
-              <div class="board"><div class="paper"><small>Заголовок</small><div class="mock-title">Первая проба <span>в пропорции 1:4</span></div></div><div class="bullets ordered"><small>Тезисы</small><ul class="slide-bullets"><li><strong>1.</strong> Встряхните упаковку</li><li><strong>2.</strong> На один стакан морса смешайте <strong>50 г концентрата</strong> и <strong>200 мл воды</strong></li><li><strong>3.</strong> Выдержите морс <strong>5 минут</strong>, чтобы раскрылся вкус ягоды</li></ul><div class="notes"><ul class="mock-points"><li>1. Встряхните упаковку</li><li>2. На один стакан морса смешайте 50 г концентрата и 200 мл воды</li><li>3. Выдержите 5 минут для раскрытия вкуса ягоды</li></ul></div></div></div></div>
-          <div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide09">Следующий слайд ↓</a></div></article>
+<article class="slide-card" data-item="b4" id="slide10">
+<div class="slide-body">
+<header class="slide-meta"><span class="num">10</span><span class="slide-tag">Блок IV · Хранение и упаковка</span><h4>Хранение на рабочей станции</h4></header>
+<div class="board long-title"><div class="paper"><small>Заголовок</small><div class="mock-title"><span>30 дней свежести</span> — прямо на рабочей станции</div></div>
+<div class="bullets"><small>Тезисы</small><ul class="copy-list"><li><strong>12 месяцев до вскрытия и 30 дней после</strong> — без потери вкуса и аромата при температуре до +25 °C</li>
+<li><strong>Не требует холода и термообработки:</strong> не занимает камеры хранения и горячий цех</li>
+<li><strong>Компактный формат 27 × 19 × 13 см:</strong> удобно размещается на полке с розливом прямо через кран</li></ul></div></div>
+<div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">Коробка на рабочей станции, на фоне — свободная зона горячего цеха.</div></div>
+</div>
+<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide11">Следующий слайд ↓</a></div>
+</article>
 
-          <!-- 09 -->
-          <article class="slide-card" data-item="b4" id="slide09">
-            <div class="slide-body">
-              <header class="slide-meta"><span class="num">09</span><span class="slide-tag">Блок IV · Выход</span><h4>Выход с 1 коробки</h4>
-              </header>
-              <div class="goal"><small>Задача</small><p>Связать выбранную насыщенность морса с количеством порций в посуде заведения. Показать, как меняется выход при другой пропорции.</p></div>
-              <div class="board"><div class="paper"><small>Заголовок</small><div class="mock-title">Выход с <span>1 коробки</span></div></div><div class="bullets"><small>Тезисы</small><ul class="slide-bullets"><li><strong>При 1:4 — 30 л морса.</strong> Это 150 стаканов по 200 мл или 120 по 250 мл</li><li>Тот же объём — 60 бутылок по 500 мл или 30 графинов по 1 л</li><li><strong>При 1:3</strong> — 24 л, <strong>при 1:5</strong> — 36 л</li><li>Комплект из четырёх коробок — 120 л при 1:4</li></ul><div class="notes"><div class="mini-bars">
-                  <div class="bar-row"><span>1:3</span><div class="bar-track"><i class="bar-fill" style="width:66.7%"></i></div><b>24 л</b></div>
-                  <div class="bar-row"><span>1:4</span><div class="bar-track"><i class="bar-fill" style="width:83.3%"></i></div><b>30 л</b></div>
-                  <div class="bar-row"><span>1:5</span><div class="bar-track"><i class="bar-fill" style="width:100%"></i></div><b>36 л</b></div>
-                </div>
-                <div class="mini-kpis">
-                  <div><strong>150</strong><span>200 мл</span></div>
-                  <div><strong>120</strong><span>250 мл</span></div>
-                  <div><strong>60</strong><span>500 мл</span></div>
-                  <div><strong>30</strong><span>1 л</span></div>
-                </div>
-              <div class="mock-foot">Из четырёх коробок — 120 л при 1:4</div>
-            </div></div></div><div class="visual"><small>Визуал</small><div class="vis-note">В центре шкалы — выбранная пропорция <strong>1:4</strong> и расчётный выход <strong>30 л</strong>. По краям для сравнения — 1:3 и 1:5. Ниже четыре варианта розлива одного объёма с числом порций под каждой ёмкостью. Данные для комплекта вынесены в отдельную строку.</div></div>
-            </div>
-          <div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide10">Следующий слайд ↓</a></div></article>
+<article class="slide-card" data-item="b4" id="slide11">
+<div class="slide-body">
+<header class="slide-meta"><span class="num">11</span><span class="slide-tag">Блок IV · Хранение и упаковка</span><h4>Устройство Bag-in-Box</h4></header>
+<div class="board"><div class="paper"><small>Заголовок</small><div class="mock-title">Секрет <span>свежести</span></div></div>
+<div class="bullets"><small>Тезисы</small><ul class="copy-list"><li>Внутри коробки — герметичный вакуумный пакет с удобным краном <strong>Bag-in-Box</strong></li>
+<li>По мере розлива пакет мягко сжимается и не пропускает кислород внутрь</li>
+<li>Концентрат не окисляется и сохраняет свежий вкус ягоды до последней капли без консервантов</li></ul></div></div>
+<div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">Наглядная визуализация внутреннего пакета внутри коробки Bag-in-Box.</div></div>
+</div>
+<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide12">Следующий слайд ↓</a></div>
+</article>
 
-          <!-- 10 -->
-          <article class="slide-card" data-item="b4" id="slide10">
-            <div class="slide-body">
-              <header class="slide-meta"><span class="num">10</span><span class="slide-tag">Блок IV · Управление объёмом</span><h4>Управление объёмом</h4>
-              </header>
-              <div class="goal"><small>Задача</small><p>Показать, как быстрое приготовление позволяет сократить запас готового морса без потери темпа выдачи.</p></div>
-              <div class="board"><div class="paper"><small>Заголовок</small><div class="mock-title">Морс <span>по мере спроса</span></div></div><div class="bullets"><small>Тезисы</small><ul class="slide-bullets"><li><strong>Объём партии</strong> зависит от фактического спроса, пропорция по техкарте сохраняется</li><li>Основной запас остаётся в концентрате. Это <strong>снижает риск списаний</strong> готового морса</li><li><strong>Без варки и охлаждения.</strong> После смешивания с водой — 5 минут выдержки</li></ul><div class="notes"><ul class="mock-points"><li>Объём партии зависит от фактического спроса, пропорция по техкарте сохраняется</li><li>Основной запас остаётся в концентрате. Это снижает риск списаний готового морса</li><li>Без варки и охлаждения. После смешивания с водой — 5 минут выдержки</li></ul></div></div></div></div>
-          <div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide11">Следующий слайд ↓</a></div></article>
+<article class="slide-card" data-item="b5" id="slide12">
+<div class="slide-body">
+<header class="slide-meta"><span class="num">12</span><span class="slide-tag">Блок V · Бренд и сотрудничество</span><h4>Опыт производителя</h4></header>
+<div class="board"><div class="paper"><small>Заголовок</small><div class="mock-title"><span>15 лет</span> создаём эталон вкуса для HoReCa</div></div>
+<div class="bullets"><small>Тезисы</small><ul class="copy-list"><li><strong>Экспертиза в индустрии:</strong> создаём продукт с точным пониманием процессов, ритма и задач профессиональной кухни</li>
+<li><strong>Рецептуры отточены с шеф-поварами:</strong> вкусовой профиль и текстура выверены под стандарты ресторанной карты</li>
+<li><strong>Гарантия того самого вкуса</strong> от партии к партии</li></ul></div></div>
+<div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">По аналогии с форматом 1,8 кг — стол в ресторане, ресторанная подача, момент налива напитка.</div></div>
+</div>
+<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide13">Следующий слайд ↓</a></div>
+</article>
 
-          <!-- 11 -->
-          <article class="slide-card" data-item="b4" id="slide11">
-            <div class="slide-body">
-              <header class="slide-meta"><span class="num">11</span><span class="slide-tag">Блок IV · Ресурсы кухни</span><h4>Ресурсы кухни</h4>
-              </header>
-              <div class="goal"><small>Задача</small><p>Показать, какие операции и ограниченные ресурсы снимает переход от собственной варки.</p></div>
-              <div class="board"><div class="paper"><small>Заголовок</small><div class="mock-title">Освобождает <span>ресурсы кухни</span></div></div><div class="bullets"><small>Тезисы</small><ul class="slide-bullets"><li><strong>Камеры хранения:</strong> запас не занимает морозильник</li><li><strong>Без цикла варки:</strong> уходят разморозка, измельчение, нагрев, процеживание и охлаждение</li><li><strong>Время команды:</strong> повара заняты основным меню — сборка напитка делегируется смене</li></ul><div class="notes"><ul class="mock-points">
-                  <li>Не занимает морозильник</li>
-                  <li>Без цикла варки</li>
-                  <li>Время команды — на меню</li>
-                </ul>
-              <div class="mock-foot">Сборка делегируется смене</div>
-            </div></div></div><div class="visual"><small>Визуал</small><div class="vis-note">Станция напитков на переднем плане и свободный горячий цех в глубине кадра.</div></div>
-            </div>
-          <div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide12">Следующий слайд ↓</a></div></article>
+<article class="slide-card" data-item="b5" id="slide13">
+<div class="slide-body">
+<header class="slide-meta"><span class="num">13</span><span class="slide-tag">Блок V · Бренд и сотрудничество</span><h4>Рейтинг и отзывы</h4></header>
+<div class="board long-title"><div class="paper"><small>Заголовок</small><div class="mock-title">Рейтинг <span>4,9 ★</span> — признание тысяч покупателей</div></div>
+<div class="bullets"><small>Тезисы</small><ul class="copy-list"><li><strong>Проверенная лояльность гостей:</strong> вкус, который уже завоевал доверие широкой аудитории</li></ul></div></div>
+<div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note"><strong>Графикой визуализировать 2–3 реальных отзыва.</strong> Блок с отзывами займёт значительную часть слайда. На фоновом изображении — выпитый до дна бокал, рядом аккуратная рука бармена или официанта ставит свежий полный бокал.</div></div>
+</div>
+<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide14">Следующий слайд ↓</a></div>
+</article>
 
-          <!-- 12 -->
-          <article class="slide-card" data-item="b4" id="slide12">
-            <div class="slide-body">
-              <header class="slide-meta"><span class="num">12</span><span class="slide-tag">Блок IV · Консистенция и дозирование</span><h4>Консистенция и дозирование</h4>
-              </header>
-              <div class="goal"><small>Задача</small><p>Перевести текучесть основы в понятное технологическое преимущество работы.</p></div>
-              <div class="board"><div class="paper"><small>Заголовок</small><div class="mock-title">Точное дозирование <span>без фильтрации</span></div></div><div class="bullets"><small>Тезисы</small><ul class="slide-bullets"><li><strong>Контроль природных пектинов</strong> — однородная текучая основа без сгустков и желирования</li><li><strong>Ровная струя из крана</strong> — легко остановить налив на нужной отметке весов</li><li><strong>Быстрое смешивание</strong> — расходится в воде, сохраняя мякоть в напитке</li></ul><div class="notes"><ul class="mock-points">
-                  <li>Контроль природных пектинов</li>
-                  <li>Ровная струя из крана</li>
-                  <li>Быстрое смешивание с мякотью</li>
-                </ul>
-              <div class="mock-foot">Без сгустков и желирования</div>
-            </div></div></div><div class="visual"><small>Визуал</small><div class="vis-note">Крупный план ровной струи из крана в прозрачную ёмкость на цифровых весах и готовый стакан с тонкой мякотью.</div></div>
-            </div>
-          <div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide13">Следующий слайд ↓</a></div></article>
+<article class="slide-card" data-item="b5" id="slide14">
+<div class="slide-body">
+<header class="slide-meta"><span class="num">14</span><span class="slide-tag">Блок V · Бренд и сотрудничество</span><h4>Первая проба</h4></header>
+<div class="board"><div class="paper"><small>Заголовок</small><div class="mock-title">Формат <span>1,8 кг</span> — для первой пробы</div><div class="mock-sub">Тот же концентрат, та же рецептура — только меньший объём</div></div>
+<div class="bullets"><small>Тезисы</small><ul class="copy-list"><li><strong>Дегустация и проработка:</strong> оцените вкус, текстуру и поведение основы в напитках и гастрономии до перехода на формат 6 кг</li></ul></div></div>
+<div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">Шеф ставит на стойку коробку 1,8 кг. Рядом на поверхности уже стоит коробка 6 кг.</div></div>
+</div>
+<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide15">Следующий слайд ↓</a></div>
+</article>
 
-          <!-- 13 -->
-          <article class="slide-card" data-item="b4" id="slide13">
-            <div class="slide-body">
-              <header class="slide-meta"><span class="num">13</span><span class="slide-tag">Блок IV · Сроки и сохранность</span><h4>Сроки и сохранность</h4>
-              </header>
-              <div class="goal"><small>Задача</small><p>Снять вопросы хранения до и после вскрытия упаковки.</p></div>
-              <div class="board"><div class="paper"><small>Заголовок</small><div class="mock-title">Сохранность до и <span>после вскрытия</span></div></div><div class="bullets"><small>Тезисы</small><ul class="slide-bullets"><li><strong>12 месяцев до вскрытия</strong> — без холодильника при температуре до +25 °C</li><li><strong>До 1 месяца после вскрытия</strong> — также без холодильника, если упаковка герметична и розлив идёт через исправный кран</li></ul><div class="notes"><div class="mini-time"><div class="t-item"><strong>12 месяцев</strong><span>до вскрытия без холодильника при температуре до +25 °C</span></div><div class="t-item open"><strong>До 1 месяца</strong><span>после вскрытия без холодильника при сохранении герметичности и розливе через исправный кран</span></div></div></div></div></div><div class="visual"><small>Визуал</small><div class="vis-note">Крупный план крана и внутреннего пакета Bag-in-Box. Рядом два срока хранения концентрата с подписями «До вскрытия» и «После вскрытия через кран».</div></div>
-            </div>
-          <div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide14">Следующий слайд ↓</a></div></article>
+<article class="slide-card" data-item="b5" id="slide15">
+<div class="slide-body">
+<header class="slide-meta"><span class="num">15</span><span class="slide-tag">Блок V · Бренд и сотрудничество</span><h4>Линейка вкусов</h4></header>
+<div class="board"><div class="paper"><small>Заголовок</small><div class="mock-title">Пять вкусов — <span>один стандарт качества</span></div></div>
+<div class="bullets"><small>Тезисы</small><ul class="copy-list"><li><strong>Брусника · Клюква · Чёрная смородина · Облепиха · Вишня</strong></li>
+<li>Единая технология и формат Bag-in-Box для всей линейки</li></ul></div></div>
+<div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">Вся линейка концентратов. Каждый вкус представлен в паре «коробка + готовый морс».</div></div>
+</div>
+<div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide16">Следующий слайд ↓</a></div>
+</article>
 
-          <!-- 14 -->
-          <article class="slide-card" data-item="b4" id="slide14">
-            <div class="slide-body">
-              <header class="slide-meta"><span class="num">14</span><span class="slide-tag">Блок IV · Размещение</span><h4>Компактность и размещение</h4>
-              </header>
-              <div class="goal"><small>Задача</small><p>Показать, сколько места занимает упаковка и как отмерять концентрат прямо с полки, оставляя коробку на месте.</p></div>
-              <div class="board"><div class="paper"><small>Заголовок</small><div class="mock-title">Розлив <span>прямо с полки</span></div></div><div class="bullets"><small>Тезисы</small><ul class="slide-bullets"><li><strong>27 × 19 × 13 см</strong> — габариты упаковки 6 кг</li><li>При розливе через кран коробку не нужно поднимать и наклонять</li></ul><div class="notes"><ul class="mock-points"><li>27 × 19 × 13 см — габариты упаковки 6 кг</li><li>Розлив через кран без подъёма и наклона коробки</li></ul></div></div></div><div class="visual"><small>Визуал</small><div class="vis-note">Боковой ракурс станции напитков. Сотрудник наливает концентрат прямо с полки через кран в мерную ёмкость. Рядом с коробкой — габариты <strong>27 × 19 × 13 см</strong>.</div></div>
-            </div>
-          <div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide15">Следующий слайд ↓</a></div></article>
-
-          <!-- 15 -->
-          <article class="slide-card" data-item="b5" id="slide15">
-            <div class="slide-body">
-              <header class="slide-meta"><span class="num">15</span><span class="slide-tag">Блок V · Карта напитков</span><h4>Использование как основы для других напитков</h4>
-              </header>
-              <div class="goal"><small>Задача</small><p>Показать универсальность базы для карты напитков заведения.</p></div>
-              <div class="board"><div class="paper"><small>Заголовок</small><div class="mock-title">Основа для <span>напитков меню</span></div></div><div class="bullets"><small>Тезисы</small><ul class="slide-bullets"><li><strong>Горячие:</strong> ягодный чай, пунш, безалкогольный глинтвейн</li><li><strong>Холодные:</strong> домашний лимонад, авторские миксы</li><li><strong>Единая закупка:</strong> расширение карты без дополнительных сиропов и баз</li></ul><div class="notes"><ul class="mock-points">
-                  <li>Горячие: чай, пунш, глинтвейн</li>
-                  <li>Холодные: лимонад, миксы</li>
-                  <li>Единая закупка без лишних баз</li>
-                </ul>
-              <div class="mock-foot">Пропорции подбираются отдельно</div>
-            </div></div></div><div class="visual"><small>Визуал</small><div class="vis-note">Три чистых вертикальных кадра в единой цветовой гамме ягоды — горячий чай в прозрачном стекле, лимонад со льдом и классический морс как центральная позиция. <em>Под сезонные подачи пропорции подбираются отдельно.</em></div></div>
-            </div>
-          <div class="under"><a href="#s7">Все блоки ↑</a><a href="#slide16">Следующий слайд ↓</a></div></article>
-
-          <!-- 16 -->
-          <article class="slide-card" data-item="b5" id="slide16">
-            <div class="slide-body">
-              <header class="slide-meta"><span class="num">16</span><span class="slide-tag">Блок V · Ассортимент</span><h4>Линейка пяти вкусов</h4>
-              </header>
-              <div class="goal"><small>Задача</small><p>Представить бренд как системного поставщика линейки и открыть точку входа через дополнительный вкус.</p></div>
-              <div class="board"><div class="paper"><small>Заголовок</small><div class="mock-title">Пять базовых <span>вкусов линейки</span></div></div><div class="bullets"><small>Тезисы</small><ul class="slide-bullets"><li>Брусника · Клюква · Чёрная смородина · Облепиха · Вишня</li><li>Единая технология, упаковка и логистика для каждой позиции</li><li>Рецептуры разработаны с участием шеф-поваров</li></ul><div class="notes"><ul class="mock-points">
-                  <li>Брусника · Клюква · Смородина</li>
-                  <li>Облепиха · Вишня</li>
-                  <li>Единая технология и логистика</li>
-                </ul>
-              <div class="mock-foot">Разработано с участием шеф-поваров</div>
-            </div></div></div></div>
-          <div class="under"><a href="#s7">Все блоки ↑</a></div></article>
-        </div>
-      </div>
-    </div>
-  </section>
+<article class="slide-card" data-item="b5" id="slide16">
+<div class="slide-body">
+<header class="slide-meta"><span class="num">16</span><span class="slide-tag">Блок V · Бренд и сотрудничество</span><h4>Поддержка и поставки</h4></header>
+<div class="board long-title"><div class="paper"><small>Заголовок</small><div class="mock-title">Мы рядом с вами на каждом этапе — <span>от первой пробы до регулярных поставок</span></div></div>
+<div class="bullets"><small>Тезисы</small><ul class="copy-list"><li><strong>Экспертная поддержка:</strong> консультируем по линейке вкусов, пропорциям и внедрению концентрата в карту бара и кухни</li>
+<li><strong>Оптовые поставки:</strong> поможем выстроить регулярные закупки в удобном объёме и графике</li>
+<li><strong>Индивидуальные рецептуры под запрос:</strong> базовые формулы неизменны, но под задачи вашего проекта мы готовы адаптировать вкусовой профиль или разработать новый</li></ul></div></div>
+<div class="visual"><small>Предварительная визуальная концепция</small><div class="vis-note">Коробка концентрата на профессиональной кухне, рядом — планшет с открытым чатом и логотипом «Ягодной пропорции» на экране.</div></div>
+</div>
+<div class="under"><a href="#s7">Все блоки ↑</a></div>
+</article>
+</div>
+</div>
+</div>
+</section>
 
   
   <footer>
